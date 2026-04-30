@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "7772348ccbe42a91",
+    "type": "split",
+    "children": [
+      {
+        "id": "95839e37a5cf62da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3c662b6497e2a0aa",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
+                "mode": "source",
+                "source": true
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Plano de aula"
+            }
+          },
+          {
+            "id": "e760ea17f2a4ab55",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UX UI Design/Plano de Ensino.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Plano de Ensino"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a8092e556db74a0c",
+    "type": "split",
+    "children": [
+      {
+        "id": "fdba2353dfd5fe2b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "88e445ed3e02e60c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "77df80d3eb6373ef",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "3385926398906903",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "93e349e033c7ea0a",
+    "type": "split",
+    "children": [
+      {
+        "id": "52215cd37867218e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0f8308a5c1caa240",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Plano de aula"
+            }
+          },
+          {
+            "id": "05b5afc93010d8e5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Plano de aula"
+            }
+          },
+          {
+            "id": "31fa458cd6e6675c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "28b101eb9a59deb2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "e28a1dc188d220bc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Plano de aula"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "88e445ed3e02e60c",
+  "lastOpenFiles": [
+    "UX UI Design/1.3 A IA como paradigma de interação/material/prompt-nadaai.md",
+    "UX UI Design/1.3 A IA como paradigma de interação/material/prompt-nadaai.md.md",
+    "UX UI Design/1.3 A IA como paradigma de interação/material/nadaai.md.md",
+    "UX UI Design/1.3 A IA como paradigma de interação/material/prompt-landpage.md",
+    "UX UI Design/1.3 A IA como paradigma de interação/material",
+    "UX UI Design/Plano de Ensino.md",
+    "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
+    "UX UI Design/1.3 A IA como paradigma de interação",
+    "UX UI Design/planejamento",
+    "UX UI Design"
+  ]
+}
