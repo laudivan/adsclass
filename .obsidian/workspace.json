@@ -4,37 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "95839e37a5cf62da",
+        "id": "7a25743c41007a40",
         "type": "tabs",
         "children": [
           {
-            "id": "3c662b6497e2a0aa",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
-                "mode": "source",
-                "source": true
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Plano de aula"
-            }
-          },
-          {
-            "id": "e760ea17f2a4ab55",
+            "id": "e363828a5a1e3602",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "UX UI Design/Plano de Ensino.md",
-                "mode": "source",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Plano de Ensino"
+              "title": "Nova aba"
             }
           }
         ]
@@ -94,7 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "93e349e033c7ea0a",
@@ -201,15 +181,32 @@
   },
   "active": "88e445ed3e02e60c",
   "lastOpenFiles": [
+    "UX UI Design/2a Chamada Av2.md",
+    "UX UI Design/Plano de Ensino.md",
+    "UX UI Design/2.3 Arquitetura de Informação e UX Writing/Materiais/Resumo.md",
+    "UX UI Design/3 USABILIDADE, ACESSIBILIDADE E TECNOLOGIAS CRIATIVAS/Plano de aula - 3.md",
+    "UX UI Design/2.3 Arquitetura de Informação e UX Writing/Plano de aula - 2.3.md",
+    "UX UI Design/3 USABILIDADE, ACESSIBILIDADE E TECNOLOGIAS CRIATIVAS/Materiais",
+    "UX UI Design/3 USABILIDADE, ACESSIBILIDADE E TECNOLOGIAS CRIATIVAS",
+    "UX UI Design/2.3 Arquitetura de Informação e UX Writing/Materiais/Prompt for Persona Generation.md",
+    "UX UI Design/2.3 Arquitetura de Informação e UX Writing/Materiais",
+    "UX UI Design/2.3 Arquitetura de Informação e UX Writing",
+    "UX UI Design/2.2 Pesquisa e Modelagem de Usuários com Suporte de IA/Plano de aula - 2.2.md",
+    "UX UI Design/2.1 O Processo do Design Centrado no Usuário/Plano de aula.md",
+    "UX UI Design/2.2 Pesquisa e Modelagem de Usuários com Suporte de IA/Materiais/Prompt for Persona Generation.md",
+    "UX UI Design/2.2 Pesquisa e Modelagem de Usuários com Suporte de IA/Materiais/Sem título.md",
+    "UX UI Design/2.2 Pesquisa e Modelagem de Usuários com Suporte de IA/Materiais",
+    "UX UI Design/2.2 Pesquisa e Modelagem de Usuários com Suporte de IA/Sem título",
+    "UX UI Design/2.1 O Processo do Design Centrado no Usuário/Material/Sem título.md",
+    "UX UI Design/2.1 O Processo do Design Centrado no Usuário/Material/Resumo - Design Thinking.md",
+    "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
+    "UX UI Design/2.1 O Processo do Design Centrado no Usuário/Material",
+    "UX UI Design/2.1 O Processo do Design Centrado no Usuário",
     "UX UI Design/1.3 A IA como paradigma de interação/material/prompt-nadaai.md",
     "UX UI Design/1.3 A IA como paradigma de interação/material/prompt-nadaai.md.md",
     "UX UI Design/1.3 A IA como paradigma de interação/material/nadaai.md.md",
     "UX UI Design/1.3 A IA como paradigma de interação/material/prompt-landpage.md",
     "UX UI Design/1.3 A IA como paradigma de interação/material",
-    "UX UI Design/Plano de Ensino.md",
-    "UX UI Design/1.3 A IA como paradigma de interação/Plano de aula.md",
-    "UX UI Design/1.3 A IA como paradigma de interação",
-    "UX UI Design/planejamento",
-    "UX UI Design"
+    "UX UI Design/1.3 A IA como paradigma de interação"
   ]
 }

@@ -50,14 +50,14 @@ Fundamentos, IHC e responsabilidade no Design. UX Design - Estratégia, Pesquisa
     - 1.2.1 Sustentabilidade Digital (Green UX): Redução da pegada de carbono através da eficiência de design.
     - 1.2.2 Design para a Diversidade: Abordagem decolonial e inclusão de perspectivas globais e locais.
     - 1.2.3 Ética no Design: Identificação e combate aos "Dark Patterns" (Padrões Obscuros).
-#### 1.3 A Inteligência Artificial como Paradigma de Interação
+#### [1.3 A Inteligência Artificial como Paradigma de Interação](./1.3%20A%20IA%20como%20paradigma%20de%20interação/Plano%20de%20aula.md)
     - 1.3.1 Introdução à IA no Design: Do design generativo aos assistentes de produtividade.
     - 1.3.2 O novo papel do Designer de ADS: O profissional como curador de algoritmos e _prompt engineering_.
     - 1.3.3 Visão Geral das Ferramentas: Introdução ao ecossistema (Lovable, Figma AI, Canva).
 
 ### UNIDADE II: UX DESIGN - ESTRATÉGIA, PESQUISA E DESCOBERTA
 
-#### 2.1 O Processo de Design Centrado no Usuário
+#### [2.1 O Processo de Design Centrado no Usuário](./2.1 O Processo do Design Centrado no Usuário/Plano de aula)
     - 2.1.1 Metodologias de Design Thinking: Empatizar, Definir, Idear, Prototipar e Testar.
     - 2.1.2 O Framework Double Diamond (Duplo Diamante): Divergência e convergência na solução de problemas.
     - 2.1.3 Lean UX e Design Sprints: A integração do design em ambientes de desenvolvimento ágil.
