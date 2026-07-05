@@ -74,7 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 274.5
   },
   "right": {
     "id": "93e349e033c7ea0a",
@@ -179,7 +179,7 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "88e445ed3e02e60c",
+  "active": "e363828a5a1e3602",
   "lastOpenFiles": [
     "UX UI Design/2a Chamada Av2.md",
     "UX UI Design/Plano de Ensino.md",
